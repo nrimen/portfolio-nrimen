@@ -225,7 +225,9 @@ const CONTENT = {
       { title: "Leave it understandable", text: "Documented components and written-up ideas, so others can build on them." },
     ],
     testimonials: [
-      // { name: "Full name", role: "Role, Company", text: "Their words." },
+      { name: "Feryel Belhajkacem", role: "Ingénieure IT ", text: "Nour, je voulais juste te dire à quel point tu es une belle personne. Pendant tous ces mois où on a travaillé ensemble, j'ai découvert quelqu'un de vraiment gentil, bienveillant et toujours prêt à aider les personnes qui l'entourent. Tu as cette belle énergie positive qui remplit un endroit et qui rend les journées plus agréables. Tu es toujours correcte, respectueuse, attentionnée et tu sais être là pour les autres sans rien attendre en retour.
+C'est rare de rencontrer des personnes comme toi, et je suis vraiment contente que notre relation ait dépassé le cadre du travail pour devenir une aussi belle amitié. Ne change surtout pas, garde toujours cette belle âme et cette énergie que tu partages avec tout le monde. ❤️" },
+      { name: "Hedi Manai", role: "Data Scientist & Backend Engineer, Kiffcom", text: "What I appreciate about Nour El Imen is that you can count on her. She takes on a problem, asks the right questions and sees it through, from front end to back end. She's a very good engineer, and a colleague you can trust." },
     ],
     faq: [
       { q: "What do you do?", a: "I'm a software engineer. I build web products end to end, from React interfaces to Node.js and cloud backends, with clean architecture and security built in." },
@@ -434,7 +436,9 @@ const CONTENT = {
       { title: "Laisser du code compréhensible", text: "Composants documentés et idées écrites, pour que d'autres puissent s'appuyer dessus." },
     ],
     testimonials: [
-      // { name: "Nom complet", role: "Poste, Entreprise", text: "Leurs mots." },
+      { name: "Feryel Belhajkacem", role: "Ingénieure IT ", text: "Nour, je voulais juste te dire à quel point tu es une belle personne. Pendant tous ces mois où on a travaillé ensemble, j'ai découvert quelqu'un de vraiment gentil, bienveillant et toujours prêt à aider les personnes qui l'entourent. Tu as cette belle énergie positive qui remplit un endroit et qui rend les journées plus agréables. Tu es toujours correcte, respectueuse, attentionnée et tu sais être là pour les autres sans rien attendre en retour.
+C'est rare de rencontrer des personnes comme toi, et je suis vraiment contente que notre relation ait dépassé le cadre du travail pour devenir une aussi belle amitié. Ne change surtout pas, garde toujours cette belle âme et cette énergie que tu partages avec tout le monde. ❤️" },
+      { name: "Hedi Manai", role: "Data Scientist & Backend Engineer, Kiffcom", text: "What I appreciate about Nour El Imen is that you can count on her. She takes on a problem, asks the right questions and sees it through, from front end to back end. She's a very good engineer, and a colleague you can trust." },
     ],
     faq: [
       { q: "Que faites-vous ?", a: "Je suis ingénieure logiciel. Je construis des produits web de bout en bout, des interfaces React aux back-ends Node.js et cloud, avec une architecture propre et la sécurité intégrée." },
